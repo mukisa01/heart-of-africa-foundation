@@ -395,40 +395,77 @@ export default function Home() {
         </div>
       </section>
 
-      {/* LEADERSHIP */}
-      <section id="leadership" className="bg-green-50 py-20">
-        <div className="mx-auto max-w-5xl px-5">
-          <div className="text-center">
-            <p className="font-bold uppercase tracking-widest text-orange-600">
-              Our Leadership
-            </p>
-            <h2 className="mt-3 text-4xl font-black text-green-950">
-              Meet Our Leadership
-            </h2>
-          </div>
+     {/* LEADERSHIP */}
+<section id="leadership" className="bg-green-50 py-20">
+  <div className="mx-auto max-w-6xl px-5">
+    <div className="text-center">
+      <p className="font-bold uppercase tracking-widest text-orange-600">
+        Our Leadership
+      </p>
 
-          <div className="mx-auto mt-12 max-w-md overflow-hidden rounded-3xl bg-white shadow-xl">
-            <img
-              src="/images/manager.jpg"
-              alt="Foundation leadership"
-              className="h-80 w-full object-cover"
-            />
-            <div className="p-8 text-center">
-              <h3 className="text-2xl font-black text-green-950">
-                MUKISA ABDULSALAM
-              </h3>
-              <p className="mt-2 font-bold text-orange-600">
-                Executive Manager
-              </p>
-              <p className="mt-4 leading-8 text-gray-600">
-                The Executive Manager of Heart of Africa Foundation,
-                helping to coordinate the foundation&apos;s programs and
-                activities in support of vulnerable children.
-              </p>
-            </div>
-          </div>
+      <h2 className="mt-3 text-4xl font-black text-green-950">
+        Meet Our Leadership
+      </h2>
+
+      <p className="mx-auto mt-4 max-w-2xl text-gray-600">
+        Meet the dedicated leaders guiding Heart of Africa Foundation
+        in its mission to support vulnerable children.
+      </p>
+    </div>
+
+    <div className="mt-12 grid gap-10 md:grid-cols-2">
+      {/* FOUNDATION DIRECTOR */}
+      <div className="overflow-hidden rounded-3xl bg-white shadow-xl">
+        <img
+          src="/owner.jpg"
+          alt="Mukisa Abdusalam - Foundation Director"
+        className="h-auto w-full object-contain object-center"
+        />
+
+        <div className="p-8 text-center">
+          <h3 className="text-2xl font-black text-green-950">
+            MUKISA ABDUSALAM
+          </h3>
+
+          <p className="mt-2 font-bold text-orange-600">
+            Foundation Director
+          </p>
+
+          <p className="mt-4 leading-8 text-gray-600">
+            The Founder and Director of Heart of Africa Foundation,
+            providing leadership and direction towards improving
+            the lives of vulnerable children.
+          </p>
         </div>
-      </section>
+      </div>
+
+      {/* EXECUTIVE MANAGER */}
+      <div className="overflow-hidden rounded-3xl bg-white shadow-xl">
+        <img
+          src="/images/manager.jpg"
+          alt="Kigenyi Sudais - Executive Manager"
+         className="h-auto w-full object-contain object-center"
+        />
+
+        <div className="p-8 text-center">
+          <h3 className="text-2xl font-black text-green-950">
+            KIGENYI SUDAIS
+          </h3>
+
+          <p className="mt-2 font-bold text-orange-600">
+            Executive Manager
+          </p>
+
+          <p className="mt-4 leading-8 text-gray-600">
+            The Executive Manager of Heart of Africa Foundation,
+            coordinating foundation programs and activities
+            in support of vulnerable children.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* DONATION */}
       <section id="donate" className="bg-orange-500 py-20">
